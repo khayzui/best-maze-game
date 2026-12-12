@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Lentera Terakhir — Labirin 7 Gerbang</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e14; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lentera Terakhir: permainan labirin 7 bab. Bantu Nara membawa lentera terakhir melewati tujuh gerbang sebelum fajar. Gerak dengan WASD atau tombol panah, klik di labirin agar Nara jalan ke sana, Shift untuk lari, P untuk jeda. Ambil semua kunci, hindari penjaga bayangan, capai Gerbang Keluar emas. Peta terisi saat kau menjelajah; setiap lari dihitung waktu dan langkahnya."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
